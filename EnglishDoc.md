@@ -1,0 +1,62 @@
+# Welcome to tiktok-matrix Chinese usage documentation!
+
+## tiktok-matrix is a **locally deployed** system that can **group control** multiple Android phones and perform **Tiktok automation**.
+
+Before running the system, you should prepare the following:
+
+1. At least 1 Windows computer (Windows 7 or above)
+2. At least 1 Android phone (below Android 12)
+3. Connect your phone and computer with a USB cable
+
+## Connect to mobile phone
+
+1. Turn on the developer mode of your phone and enable USB debugging
+2. Connect the phone to the computer through the USB data cable. If this is the first time the phone is plugged into the computer, a pop-up window will pop up asking whether USB debugging is allowed. Please click Allow.
+
+## Install software package
+
+1. Download the .msi installation package from [here](https://github.com/niostack/tiktok-matrix/releases)
+2. Double-click the installation package to install
+
+## Start the system
+
+1. Open the software you just installed
+2. Select target country
+3. If your network environment meets the requirements of tiktok, you need to click to disable the proxy.
+4. If you need the system to manage the proxy function of your phone, please fill in a usable http proxy address.
+5. Click the WebServer start button and a cmd window will open. Do not close it.
+6. Click the Agent start button and a cmd window will open. Do not close it.
+7. After the system starts, it will automatically initialize the mobile phone environment and install 2 apk software. If the mobile phone pops up whether to allow the installation, please click Allow.
+
+## Initialization
+
+1. Click the button to the right of the WebServer start button to open the tiktok-matrix operation background page
+2. Click the device management menu to check whether the connected mobile phone screen is displayed.
+3. If the screen is not displayed, please refresh and try again later. If you cannot see the connected device for more than 3 minutes, please contact us for resolution.
+
+## Instructions
+
+### Group management
+
+The first step to use system functions is to create a group, in which you can configure rules for automatic publishing and automatic account maintenance.
+1. Click the group menu and click the Create button to create a group
+2. Fill in an easily identifiable title to facilitate subsequent management.
+3. If you want the device to automatically open TikTok to watch videos, please turn on the automatic account maintenance switch and configure at least one account maintenance timer. Please separate multiple times with commas. The system will automatically open tiktok at the specified time to randomly browse recommended videos, and perform random interactive operations such as likes, favorites, and followers according to the configuration. This function helps improve the quality of the account and makes tiktok feel that the account is more like a real person. operate.
+4. If you need the device to automatically publish videos, please turn on the automatic publishing switch and configure at least one automatic publishing time. Please separate multiple times with commas. Currently, the system supports two types of publishing tasks: materials uploaded by yourself and tiktok official AI materials. If you need to add a product link to the automatically posted video, please configure a product link. This link can be obtained by copying the link from the share button in the upper right corner of the product details.
+
+### Account Management
+
+1. You need to associate a tiktok account with the connected device
+2. If you do not have an account, you can click the device details - automatic script - registration button. After a moment, an account will be automatically registered and automatically saved to the account list (the registration process requires manual intervention to resolve the human-machine verification image). After the registration is completed Please go to the account list to modify the account grouping.
+3. If you already have an account, you can click the Add button in the account menu to save the account to the system and associate a device and group with the account. After saving, you can manually log in to the account or click the Device Details-Automatic Script-Login button to automatically log in to the account.
+
+### Upload material
+Now you're just one step away from automatic publishing.
+1. Return to group management, click the upload material button on the group you just created, and upload one or more materials in batches
+2. The system will check every minute whether there is enough material to create a scheduled release task
+
+### Automatically publish
+
+1. After uploading the material and waiting for 1 minute, you can open the automatic publishing menu to check whether the automatic publishing task is successfully created. Note: Now only the scheduled task is created in advance, and the publishing task is not actually executed.
+2. If you do not see the publishing task, please check: whether the automatic publishing switch is turned on for the group, whether there is an account associated with the group, and whether materials have been uploaded to the group.
+3. When the time reaches the scheduled time, the system will automatically open tiktok and automatically push the materials to the mobile phone for a fully automatic publishing operation. If a product link is configured, the product link will also be added automatically.
