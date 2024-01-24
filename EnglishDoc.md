@@ -1,4 +1,4 @@
-# Welcome to tiktok-matrix Chinese usage documentation!
+# Welcome to tiktok-matrix English usage documentation!
 
 ## tiktok-matrix is a **locally deployed** system that can **group control** multiple Android phones and perform **Tiktok automation**.
 
