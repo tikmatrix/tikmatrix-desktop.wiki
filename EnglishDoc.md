@@ -1,17 +1,24 @@
-# Welcome to tiktok-matrix English usage documentation!
+# Welcome to tiktok-matrix Chinese usage documentation!
 
 ## tiktok-matrix is a **locally deployed** system that can **group control** multiple Android phones and perform **Tiktok automation**.
 
 Before running the system, you should prepare the following:
-
+## **Warning: Please do not use your usual mobile phone to test! ! ! Because in order to ensure long-term stable operation, the system will regularly clear the video material in the mobile phone album! ! ! **
 1. At least 1 Windows computer (Windows 7 or above)
-2. At least 1 Android phone (below Android 12)
+2. At least 1 Android phone (supports Android 4.4 - Android 11, because the open source [minicap](https://github.com/DeviceFarmer/minicap) supports limitations for screen mirroring)
 3. Connect your phone and computer with a USB cable
+
+## Computer network configuration
+
+1. Turn off the computer firewall, because the mobile phone and the computer need to transmit data to each other through the intranet IP, and the firewall will block the connection by default.
+2. Turn off VPN global rules, because VPN global rules will also block connections to the intranet 192.168 network segment.
 
 ## Connect to mobile phone
 
 1. Turn on the developer mode of your phone and enable USB debugging
-2. Connect the phone to the computer through the USB data cable. If this is the first time the phone is plugged into the computer, a pop-up window will pop up asking whether USB debugging is allowed. Please click Allow.
+2. Turn on USB debugging (security settings)
+3. Open the USB installation
+4. Connect the phone to the computer through the USB data cable. If this is the first time the phone is plugged into the computer, a pop-up window will pop up asking whether USB debugging is allowed. Please click Allow.
 
 ## Install software package
 
@@ -99,5 +106,5 @@ Now you're just one step away from automatic publishing.
 1. If the automatic account maintenance function is turned on for a group and there are accounts available in the group, the system will check and create scheduled account maintenance tasks every minute.
 2. You can view the status of all scheduled account maintenance tasks in the automatic account maintenance menu
 3. The duration of each account maintenance task is 10 minutes. Once the account maintenance is completed, it will automatically exit.
-4. Account maintenance will automatically refresh the recommended videos. Each video will be watched for 1-30 seconds randomly, and the likes, collections and following operations will be performed randomly.
+4. Account maintenance will automatically refresh the recommended videos. The viewing time of each video is randomly 1-30 seconds, and the like, favorite and follow operations will be performed randomly.
 <img width="1429" alt="Screenshot 2024-01-24 11 37 44" src="https://github.com/niostack/tiktok-matrix/assets/12130231/14ba3077-d52b-4eaa-a208-474e3036a329 ">
