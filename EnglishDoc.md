@@ -75,8 +75,8 @@ This function is used to quickly register a Tiktok account. The email address us
 
 ##### How to have an unlimited number of email addresses for your own domain name
 
-[Easily create and route email addresses with Cloudflare Email Routing](https://blog.cloudflare.com/zh-cn/introducing-email-routing-zh-cn/)
-[Use Cloudflare email routing catch-all function](https://developers.cloudflare.com/email-routing/setup/email-routing-addresses/#catch-all-address)
+1. [Easily create and route email addresses with Cloudflare Email Routing](https://blog.cloudflare.com/zh-cn/introducing-email-routing-zh-cn/)
+2. [Use Cloudflare email routing catch-all function](https://developers.cloudflare.com/email-routing/setup/email-routing-addresses/#catch-all-address)
 
 #### Automatically modify avatar
 
