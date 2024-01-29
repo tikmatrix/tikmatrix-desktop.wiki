@@ -72,6 +72,12 @@ This function is used for: manually adding an account and binding the device, an
 #### Automatic registration
 
 This function is used to quickly register a Tiktok account. The email address used is the email address of @niostack.com, and the email address is automatically and randomly generated. Manual intervention is required to process the human-machine verification code.
+
+##### How to have an unlimited number of email addresses for your own domain name
+
+[Easily create and route email addresses with Cloudflare Email Routing](https://blog.cloudflare.com/zh-cn/introducing-email-routing-zh-cn/)
+[Use Cloudflare email routing catch-all function](https://developers.cloudflare.com/email-routing/setup/email-routing-addresses/#catch-all-address)
+
 #### Automatically modify avatar
 
 This function is used to automatically upload and set an avatar after registration is completed. The avatar is a beautiful girl picture built into the system. We will consider opening and configuring the built-in avatar function later.
