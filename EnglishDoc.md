@@ -27,7 +27,7 @@ Before running the system, you should prepare the following:
 
 ## Start the system
 
-1. Open the software you just installed
+1. Open the software you just installed(It needs to be started with administrator privileges. A pop-up window will pop up by default. If not, please right-click and select Run as Administrator)
 2. Select target country
 3. If your network environment meets the requirements of tiktok, you need to click to disable the proxy.
 4. If you need the system to manage the proxy function of your phone, please fill in a usable http proxy address.
