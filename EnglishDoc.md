@@ -31,7 +31,8 @@ Before running this system, you should prepare the following items:
 2. Click the WebServer Start button; it will open a cmd window—do not close it.
 3. Click the Agent Start button; it will open a cmd window—do not close it.
 4. After the system starts, it will automatically initialize the phone environment and install two APKs. If the phone prompts whether to allow installation, click "Allow."
-![Screenshot](https://github.com/niostack/tiktok-matrix/assets/12130231/157113cf-ecf2-4118-8575-1474ad22ca9e)
+<img width="801" alt="截屏2024-02-04 16 33 20" src="https://github.com/niostack/tiktok-matrix/assets/12130231/4095109f-006d-4e66-9825-045af991bc2c">
+
 
 ## Initialization
 
