@@ -1,116 +1,111 @@
-## Welcome to the tiktok-matrix Chinese documentation!
+# Welcome to the tiktok-matrix Chinese user documentation!
 
-## tiktok-matrix is a **locally deployed** system that can **group control** multiple Android phones for **Tiktok automation**.
+## tiktok-matrix is a **locally deployable** system that allows **group control** of multiple Android phones for **TikTok automation**.
 
-Before running the system, you should prepare the following:
-## **WARNING: Please do not test it with your usual phone!!!! Because the system will regularly empty the video clips from the phone albums in order to ensure long-term stable operation!!! **
-1. Windows computer at least 1 (Windows 7 or above)
-2. Android phone at least 1 (support Android 4.4 - Android 11, because the cast screen using open source [minicap](https://github.com/DeviceFarmer/minicap) support limitations)
-3. a USB cable to connect the phone and computer
+Before running this system, you should prepare the following items:
+## **Warning: Do not test with your regular phone!!! The system will periodically clear the video materials in the phone's album to ensure long-term stability!!!**
+1. At least one Windows computer (Windows 7 or above)
+2. At least one Android phone (supports Android 4.4 - Android 11, as screen casting uses the open-source [minicap](https://github.com/DeviceFarmer/minicap) with limitations)
+3. A USB cable to connect the phone and the computer
 
 ## Computer Network Configuration
 
-1. close the computer firewall, because the phone and computer need to transfer data to each other through the intranet ip, the firewall will block the connection by default
-2. disable vpn global rules, because vpn global rules will also block connections to the 192.168 segment of the intranet.
+1. Turn off the computer firewall because the phone needs to transfer data with the computer through internal IP, and the firewall will block the connection by default.
+2. Turn off VPN global rules, as VPN global rules can also block connections to the internal 192.168 network.
 
-## Connecting to a cell phone
+## Connecting the Phone
 
-1. Turn on the developer mode of your phone and enable USB debugging. 2.
-2. Turn on USB debugging (security setting)
-3. Open USB installation
-4. Connect the phone to the computer via USB cable, if it is the first time to plug the phone into the computer, it will pop up a pop-up window asking whether to allow usb debugging, please click allow
+1. Enable the developer mode on the phone and turn on USB debugging.
+2. Enable USB debugging (Security settings).
+3. Enable USB installation.
+4. Connect the phone to the computer via USB. If it's the first time the phone is connected to this computer, a prompt will appear asking for permission for USB debugging. Click "Allow."
 
-## Install the package
+## Installing Software Packages
 
-1. Download the .msi package from [here](https://github.com/niostack/tiktok-matrix/releases). 2.
-2. Double-click the package to install it
+1. Download the .msi installation package from [here](https://github.com/niostack/tiktok-matrix/releases).
+2. Double-click the installation package to install.
 
-## Starting the system
+## Starting the System
 
-1. Open the software you just installed (you need to start it with administrator privileges, which will be prompted by a popup window by default, if not, please manually right-click and select Administrator Run)
-2. Click on the WebServer startup button, a cmd window will open, do not close it.
-3. Click the Agent startup button, a cmd window will open, do not close it.
-4. after system startup, it will initialize the phone environment automatically, it will install 2 apk software, if the phone pops up whether to allow the installation, please click allow.
-<img width="800" alt="screenshot 2024-01-24 10 31 26" src="https://github.com/niostack/tiktok-matrix/assets/12130231/157113cf-ecf2-4118-8575- 1474ad22ca9e">
-
+1. Open the recently installed software (it needs to be started with administrator privileges, and a prompt will appear by default; if not, manually right-click and select "Run as Administrator").
+2. Click the WebServer Start button; it will open a cmd window—do not close it.
+3. Click the Agent Start button; it will open a cmd window—do not close it.
+4. After the system starts, it will automatically initialize the phone environment and install two APKs. If the phone prompts whether to allow installation, click "Allow."
+![Screenshot](https://github.com/niostack/tiktok-matrix/assets/12130231/157113cf-ecf2-4118-8575-1474ad22ca9e)
 
 ## Initialization
 
-1. Click on the button to the right of the WebServer startup button to open the tiktok-matrix operation backend page.
-2. Click on the Device Management menu to see if the screen of the connected cell phone is displayed.
-3. If the screen is not displayed, please refresh and try again later, if you can't see the connected device for more than 1 minute, please contact us to solve the problem!
-Please contact us to solve the problem. [Screenshot 2024-01-24 10 47 32](https://github.com/niostack/tiktok-matrix/assets/12130231/58a6efa3-4f2a-43b7-b379-186fba98d7de)
+1. Click the button on the right side of the WebServer Start button to open the tiktok-matrix control panel.
+2. Click on the Device Management menu to see if the connected phone screen is displayed.
+3. If the screen is not displayed, please refresh later. If no connected devices are visible for more than 1 minute, contact us for assistance.
+![Screenshot](https://github.com/niostack/tiktok-matrix/assets/12130231/58a6efa3-4f2a-43b7-b379-186fba98d7de)
 
-
-## Operating Instructions
+## Operation Instructions
 
 ### Group Management
 
-The first step in using the system features is to create a group, in which you can configure the rules for auto-posting and auto-feeding.
-1. Click the Groups menu and click the Create button to create a group.
-2. Fill in an easily recognizable title for easy management.
-3. If you need to let your device open tiktok automatically to brush video, please turn on the auto-feeding switch, and configure at least 1 timer time for feeding numbers, please separate multiple times with comma. The system will automatically open tiktok to browse the recommended videos randomly at the set time, and perform random interactive operations such as liking, favoriting, paying attention, etc. according to the configuration, this function helps to improve the quality of the account, and make tiktok feel that the account is more like a real person's operation.
-4. If you need to let the device publish videos automatically, please turn on the auto-publishing switch and configure at least 1 timer for auto-publishing, and separate multiple timers with commas. Currently the system supports 2 types of posting tasks: self-uploaded clips and tiktok official AI clips. If you need to add a product link to the auto-posted video, please configure 1 product link, which can be obtained by copying the link from the share button in the upper right corner of the product details.
-<img width="1440" alt="Screenshot 2024-01-24 10 59 14" src="https://github.com/niostack/tiktok-matrix/assets/12130231/15b166b9-20fb-4c7f-9fc6- 4bedef8dae1b">
+The first step in using the system's functionality is to create a group. In the group, you can configure rules for automatic posting and automatic nurturing.
+1. Click on the group menu and then click the create button to create a group.
+2. Enter a recognizable title for easy management later.
+3. If you want the device to automatically open TikTok to watch videos, turn on the automatic nurturing switch and configure at least one nurturing schedule. The system will automatically open TikTok at the specified time to randomly browse recommended videos and perform random interactions such as likes, favorites, and follows, helping improve the account's quality.
+4. If you want the device to automatically post videos, turn on the automatic posting switch and configure at least one automatic posting schedule. The system currently supports two types of posting tasks: self-uploaded materials and TikTok official AI materials. If you want to add a product link to automatically posted videos, configure a product link, which can be copied from the share button in the upper right corner of the product details.
+![Screenshot](https://github.com/niostack/tiktok-matrix/assets/12130231/15b166b9-20fb-4c7f-9fc6-4bedef8dae1b)
 
+### Account Management
 
-### Account management
+1. Associate a TikTok account with the connected device.
+2. If you don't have an account, click on Device Details -> Auto Script -> Register button. After a while, an account will be automatically registered and saved to the account list (the registration process requires manual intervention to solve the human verification image). After registration, modify the account's group in the account list.
+3. If you already have an account, click on the account menu, click the add button, and save the account to the system, associating it with a device and group. After saving, you can manually log in to the account or click Device Details -> Auto Script -> Login button to automatically log in.
+![Screenshot](https://github.com/niostack/tiktok-matrix/assets/12130231/740646d8-3917-4e5c-bb6e-607bddb7985a)
 
-1. you need to have a tiktok account associated with the connected devices
-2. If you don't have an account, you can click the Device Details-Autoscript-Register button, and after a moment, you will automatically register an account and save it to the account list (the registration process requires human intervention to solve the man-machine verification picture), and after the registration is completed, please go to the account list to modify the grouping of your account. 3.
-3. If you already have an account, you can click the Add button in the Account menu to save the account in the system and associate a device and group to the account. After saving the account, you can login manually or click Device Details - Auto Script - Login button to login the account automatically.
-<img width="1440" alt="screenshot 2024-01-24 11 15 32" src="https://github.com/niostack/tiktok-matrix/assets/12130231/740646d8-3917-4e5c-bb6e- 607bddb7985a">
-
-### Automated scripts
+### Auto Script
 
 #### Auto Login
 
-This feature is used for: manually added accounts and bound devices, then clicking the login button on the device can automate the automatic login to Tiktok. Manual intervention is required to handle the human verification code.
-#### Automatic Registration
+This feature is used for automatically logging into TikTok after manually adding an account and binding it to a device. Clicking the login button on the device will initiate the automated login process. Human intervention is required for handling human verification captchas.
 
-This function is used for: quick registration of Tiktok account, 所用的邮箱是@niostack.com的邮箱, the email address is automatically generated randomly. Manual intervention is required to handle the captcha.
+#### Auto Register
 
-##### How to have unlimited number of email addresses for your own domain name
+This feature is used for quickly registering a TikTok account. The email used is from a @niostack.com domain and is randomly generated. Human intervention is required to solve the human verification captcha.
 
-1. [Easily create and route email addresses using Cloudflare email routing](https://blog.cloudflare.com/zh-cn/introducing-email-routing-zh-cn/)
-2. [Use Cloudflare email routing catch-all feature](https://developers.cloudflare.com/email-routing/setup/email-routing-addresses/#catch-all-address)
+##### How to have an unlimited number of email addresses with your own domain
 
+1. [Use Cloudflare Email Routing to Easily Create and Route Email Addresses](https://blog.cloudflare.com/introducing-email-routing/)
+2. [Use Cloudflare Email Routing Catch-All Feature](https://developers.cloudflare.com/email-routing/setup/email-routing-addresses/#catch-all-address)
 
-#### Automatically change avatar
+#### Auto Change Avatar
 
-This function is used to upload and set the avatar automatically after the registration is completed, the avatar is a beautiful girl picture built-in by the system, and we will consider opening the function of configuring the built-in avatar later.
-#### Automatically set time zone
+This feature is used for automatically uploading and setting an avatar after registration. The avatar is a system-built image of a beautiful woman. Configuration options for built-in avatars may be opened in the future.
 
-This function is used when you need to change the time zone of your cell phone after the first deployment, the system will automatically select the corresponding time zone according to the country selected by the software.
-#### Automatic Account Information Collection
+#### Auto Set Time Zone
 
-This function is used to collect user name, number of followers, whether the permission to bring goods is opened or not, commission income and other information and save it to the account information, the collected information can be viewed in the account list.
+This feature is used for automatically setting the phone's time zone based on the selected country during the initial deployment.
 
-<img width="1440" alt="screenshot 2024-01-24 11 49 15" src="https://github.com/niostack/tiktok-matrix/assets/12130231/4cace243-ac41-4ebd-82dc- 604f28e1d363">
+#### Auto Account Information Collection
 
+This feature is used for collecting account information such as username, number of followers, whether merchandising permissions are enabled, commission earnings, etc. The collected information can be viewed in the account list.
+![Screenshot](https://github.com/niostack/tiktok-matrix/assets/12130231/4cace243-ac41-4ebd-82dc-604f28e1d363)
 
+### Upload Materials
 
-### Uploading footage
-Now it's just one step away from auto-posting.
-1. Go back to the group management, click the Upload Clip button on the top of the group you just created, and batch upload one or more clips.
-2. The system will check every minute if there are enough clips to create a timed posting task.
-<img width="1440" alt="Screenshot 2024-01-24 11 24 06" src="https://github.com/niostack/tiktok-matrix/assets/12130231/fd6e3715-c47f-49cf-8a64- b2d055c4b0a5">
+Now you're just one step away from automatic posting.
+1. Go back to Group Management, click the Upload Materials button above the group you created, and upload one or more materials in batches.
+2. The system will check every minute if there are enough materials to create scheduled posting tasks.
+![Screenshot](https://github.com/niostack/tiktok-matrix/assets/12130231/fd6e3715-c47f-49cf-8a64-b2d055c4b0a5)
 
+### Auto Posting
 
-### Auto-posting
+1. After uploading materials, wait for 1
 
-1. After uploading the material and waiting for 1 minute, you can open the AutoPublish menu to see if the auto-publishing task is created successfully, note: now it is just a pre-created timed task, not really executing the publishing task.
-2. If you don't see the publishing task, please check: whether the automatic publishing switch is turned on in the group, whether there is an account associated with the group, and whether you uploaded the material to the group.
-3. When the time comes, the system will automatically turn on tiktok and push the material to the cell phone for a fully automated publishing operation. If you have configured a product link, it will be added automatically.
-<img width="1431" alt="screenshot 2024-01-24 11 44 07" src="https://github.com/niostack/tiktok-matrix/assets/12130231/6820ac2b-e11a-4df2-a0be- 1b16ffb046db">
+ minute, then open the Auto Posting menu to see if the scheduled posting tasks were successfully created. Note: Currently, only scheduled tasks are pre-created, and the actual execution of posting tasks has not yet occurred.
+2. If you don't see posting tasks, check if the group has the automatic posting switch turned on, if any accounts are associated with the group, and if materials have been uploaded to the group.
+3. When the scheduled time arrives, the system will automatically open TikTok and push the materials to the phone for a fully automated posting operation. If a product link is configured, it will also be added automatically.
+![Screenshot](https://github.com/niostack/tiktok-matrix/assets/12130231/6820ac2b-e11a-4df2-a0be-1b16ffb046db)
 
+### Auto Nurturing
 
-
-### Auto-feed
-1. If the grouping is enabled and there is an account available in the grouping, the system will check and create a timer task every minute. 2.
-2. You can check the status of all timed tasks in the Auto-Numbering menu.
-3. The duration of each task is 10 minutes, and the task will be exited automatically when it is finished.
-4. The feed will automatically refresh the recommended videos, each video will be watched for 1-30 seconds randomly, and will be liked, favorite and followed randomly.
-<img width="1429" alt="Screenshot 2024-01-24 11 37 44" src="https://github.com/niostack/tiktok-matrix/assets/12130231/14ba3077-d52b-4eaa-a208- 474e3036a329">
-
- Translated with www.DeepL.com/Translator (free version)
+1. If the group has the automatic nurturing function enabled and there are available accounts in the group, the system will check and create scheduled nurturing tasks every minute.
+2. In the Auto Nurturing menu, you can view the status of all scheduled nurturing tasks.
+3. Each nurturing task lasts for 10 minutes and will automatically exit upon completion.
+4. Nurturing will automatically refresh recommended videos, and the duration of each video view is randomly set between 1-30 seconds, with random likes, favorites, and follows.
+![Screenshot](https://github.com/niostack/tiktok-matrix/assets/12130231/14ba3077-d52b-4eaa-a208-474e3036a329)
